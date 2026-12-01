@@ -84,7 +84,9 @@ I'm a Software Engineering student at Lahore Garrison University building clean,
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Monam1083/github-stats/main/profile/stats.svg" alt="GitHub stats" width="49%">
+  <img src="https://raw.githubusercontent.com/Monam1083/github-stats/main/profile/stats.svg" alt="GitHub stats" width="49%">  
+</p>
+<p align="center">
   <img src="https://raw.githubusercontent.com/Monam1083/github-stats/main/profile/streak.svg" alt="Contribution streak" width="49%">
 </p>
 <p align="center">
