@@ -28,7 +28,7 @@ I'm a Software Engineering student at Lahore Garrison University building clean,
 
 | Project | Event | Result | Links |
 |---|---|---|---|
-| **BayyanAI**: voice-powered ledger and stock app for Karyana shops | Hacktoberfest Hack Day Lahore, Oct 2026 | 🥇 Best Open-Source AI Project | [Code](https://github.com/Monam1083/BayanAI-) · [Certificate](https://monam.tech/hackathon-bayyanai-certificate.jpg) |
+| **BayyanAI**: voice-powered ledger and stock app for Karyana shops | Hacktoberfest Hack Day Lahore, Oct 2026 | 🥇 Winner  Best Open-Source AI Project | [Code](https://github.com/Monam1083/BayanAI-) · [Certificate](https://monam.tech/hackathon-bayyanai-certificate.jpg) |
 | **Junior Astronaut Mission Trainer**: lunar survival simulation | NASA Space Apps Challenge, Nov 2026 | 🚀 Participant | [Code](https://github.com/muhammadawais65u/NasaSpaceApp) · [Demo](https://monam.tech/hackathon-nasa-demo.mp4) · [Slides](https://monam.tech/hackathon-nasa-slides.pdf) |
 
 ## 📱 Featured Projects
