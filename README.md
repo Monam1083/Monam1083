@@ -2,9 +2,9 @@
 
 ### Flutter Developer · Mobile Application Developer · BS Software Engineering Student
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=02569B&center=true&vCenter=true&width=600&lines=Building+clean%2C+performant+mobile+apps;Flutter+%C2%B7+Firebase+%C2%B7+Clean+Architecture;Currently+building+TimeFlow+%40+Adivantech)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=02569B&center=true&vCenter=true&width=600&lines=Building+clean%2C+performant+mobile+apps;Flutter+%C2%B7+Firebase+%C2%B7+Clean+Architecture;Winner+%C2%B7+Best+Open-Source+AI+Project)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-monam-majeed-b33b07379/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/monammajeed/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-monam.tech-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://monam.tech/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:monammajeed1083@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Monam1083-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Monam1083)
@@ -13,17 +13,33 @@
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineering student at Lahore Garrison University (6th semester, Class of 2027) specializing in building clean, performant mobile applications with Flutter and Dart. My work spans state management (Riverpod, Provider, GetX), Firebase integration, REST APIs, local databases, and architecture patterns like MVVM and MVC. I enjoy blending mobile development with ML — from OCR-powered scanners to AI prediction systems.
+I'm a Software Engineering student at Lahore Garrison University building clean, performant mobile apps with Flutter and Dart. My work spans state management, Firebase, REST APIs, local databases and MVVM / MVC architecture, and I enjoy blending mobile development with AI and ML.
 
-I'm currently a Flutter Developer Intern at **Adivantech (Pvt) Ltd**, building **TimeFlow**, a smart time-blocking app and I'm certified by **IBM** and **Google Cloud**, with completed Forage job simulations from JPMorgan Chase & Co., Walmart Global Tech, and Deloitte.
+- 💼 Flutter Development Intern at **CypherNex** and **U Devs**
+- 🕘 Previously Flutter Developer Intern at **Adivantech** (built **TimeFlow**, a smart time-blocking app) and **CodeAlpha**
+- ☁️ Technical Co-Lead, **AWS Student Builder Group LGU**
+- 📱 Mobile App Co-Lead, **Google Developer Group on Campus LGU**
+- 🎓 BS Software Engineering, 6th semester (Class of 2027)
+- 🔭 Exploring AI-integrated Flutter apps and Machine Learning
+- 🌱 Contributing to open source through fork → commit → PR workflows
+- 🌍 Based in Lahore, Pakistan, open to onsite and remote internships
 
-- 🎓 BS Software Engineering @ Lahore Garrison University — 6th Semester (Class of 2027)
-- 💼  Ex Flutter Developer Intern @ **Adivantech (Pvt) Ltd** 
-- 🏅 Certified by IBM & Google Cloud
-- 💼 Forage job simulations: JPMorgan Chase & Co., Walmart Global Tech, Deloitte
-- 🔭 Currently exploring: AI-integrated Flutter apps & Machine Learning
-- 🌱 Actively contributing to open source via fork → commit → PR workflows
-- 🌍 Based in Lahore, Pakistan — open to onsite & remote internships
+## 🏆 Hackathons
+
+| Project | Event | Result | Links |
+|---|---|---|---|
+| **BayyanAI**: voice-powered ledger and stock app for Karyana shops | Hacktoberfest Hack Day Lahore, Oct 2026 | 🥇 Best Open-Source AI Project | [Code](https://github.com/Monam1083/BayanAI-) · [Certificate](https://monam.tech/hackathon-bayyanai-certificate.jpg) |
+| **Junior Astronaut Mission Trainer**: lunar survival simulation | NASA Space Apps Challenge, Nov 2026 | 🚀 Participant | [Code](https://github.com/muhammadawais65u/NasaSpaceApp) · [Demo](https://monam.tech/hackathon-nasa-demo.mp4) · [Slides](https://monam.tech/hackathon-nasa-slides.pdf) |
+
+## 📱 Featured Projects
+
+| Project | Built with | Links |
+|---|---|---|
+| **Visiting Card Scanner** | Flutter, Provider, Sqflite | [Code](https://github.com/Monam1083/Visiting-Card-Scanner-Flutter-Application) · [Demo](https://drive.google.com/file/d/15JoeCV5pcJnQLkekvLFf0uqS20H9YNqh/view) |
+| **Flickd (Movie DB App)** | Flutter, Riverpod, TMDB API | [Code](https://github.com/Monam1083/Movie-Application) · [Demo](https://drive.google.com/file/d/1R4Q87FNE6xQWr5Bfn7KoQxRl-ywrJ4ee/view) |
+| **Language Translator** | Flutter, Speech-to-Text, TTS | [Code](https://github.com/Monam1083/Language-Translator-Application) · [Demo](https://drive.google.com/file/d/1n-Xf5ff2hVvsMYf-YtTyQecDe0mYcWBk/view) |
+| **Weather App** | Flutter, OpenWeather API | [Code](https://github.com/Monam1083/Weather-Mobile-Application) · [Demo](https://drive.google.com/file/d/1vh6xklfpkWu5BOph2eMyF3eo-M7ttn-7/view) |
+| **AI Blood Pressure Prediction** | Python, Flask, scikit-learn | [Code](https://github.com/Monam1083/AI-Blood-Pressure-Prediction-System) |
 
 ## 🛠️ Tech Stack
 
@@ -57,40 +73,27 @@ I'm currently a Flutter Developer Intern at **Adivantech (Pvt) Ltd**, building *
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-## 🚀 Featured Projects
+## 📜 Certifications
 
-| Project | Stack | Highlights |
-|---|---|---|
-| [**Visiting Card Scanner**](https://github.com/Monam1083/Visiting-Card-Scanner-Flutter-Application) | Flutter · Sqflite · Provider | ML Kit OCR contact scanner with full CRUD, camera integration, signed APK |
-| [**Language Translator**](https://github.com/Monam1083/Language-Translator-Application) | Flutter · Google Translate · STT/TTS | 30+ languages, real-time voice input, offline history, dark mode |
-| [**Flickd — Movie DB App**](https://github.com/Monam1083/Movie-Application) | Flutter · Riverpod · TMDB API | Search, trailers, cast info, and local watchlist storage |
-| [**Weather App**](https://github.com/Monam1083/Weather-Mobile-Application) | Flutter · OpenWeather API | Location-based forecasts with animated weather conditions |
-| [**AI Blood Pressure Prediction**](https://github.com/Monam1083/AI-Blood-Pressure-Prediction-System) | Python · Flask · scikit-learn | Compares Random Forest, SVM & Logistic Regression models |
+- Google AI Professional Certificate
+- NASA Open Science Essentials
+- IBM and Google Cloud certifications
+- University of Michigan (Python) and GitHub Essentials
+- Forage job simulations: JPMorgan Chase & Co., Walmart Global Tech, Deloitte
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/Monam1083">
-    <img src="https://raw.githubusercontent.com/Monam1083/github-stats/main/profile/stats.svg?v=1796017959" alt="GitHub Stats" />
-  </a>
+  <img src="https://raw.githubusercontent.com/Monam1083/github-stats/main/profile/stats.svg" alt="GitHub stats" width="49%">
+  <img src="https://raw.githubusercontent.com/Monam1083/github-stats/main/profile/streak.svg" alt="Contribution streak" width="49%">
 </p>
-
 <p align="center">
-  <a href="https://github.com/Monam1083">
-    <img src="https://raw.githubusercontent.com/Monam1083/github-stats/main/profile/streak.svg?v=1796017959" alt="GitHub Streak" />
-  </a>
+  <img src="https://raw.githubusercontent.com/Monam1083/github-stats/main/profile/top-langs.svg" alt="Top languages" width="40%">
 </p>
-
 <p align="center">
-  <a href="https://github.com/Monam1083">
-    <img src="https://raw.githubusercontent.com/Monam1083/github-stats/main/profile/top-langs.svg?v=1796017959" alt="Top Languages" />
-  </a>
+  <img src="https://raw.githubusercontent.com/Monam1083/github-stats/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%">
 </p>
 
-## 🎮 3D Contribution Graph
+---
 
-<p align="center">
-  <a href="https://github.com/Monam1083">
-    <img src="https://raw.githubusercontent.com/Monam1083/github-stats/main/profile-3d-contrib/profile-night-rainbow.svg?v=1796017959" alt="3D Contribution Graph" width="90%"/>
-  </a>
-</p>
+<p align="center">📫 Open to collaboration. Reach me at <a href="mailto:monammajeed1083@gmail.com">monammajeed1083@gmail.com</a></p>
