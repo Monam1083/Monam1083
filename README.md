@@ -16,7 +16,7 @@
 I'm a Software Engineering student at Lahore Garrison University building clean, performant mobile apps with Flutter and Dart. My work spans state management, Firebase, REST APIs, local databases and MVVM / MVC architecture, and I enjoy blending mobile development with AI and ML.
 
 - 💼 Flutter Development Intern at **CypherNex** and **U Devs**
-- 🕘 Previously Flutter Developer Intern at **Adivantech** (built **TimeFlow**, a smart time-blocking app) and **CodeAlpha**
+- 🕘 Previously Flutter Developer Intern at **Adivantech** (built **TimeFlow**, a smart time-blocking app) 
 - ☁️ Technical Co-Lead, **AWS Student Builder Group LGU**
 - 📱 Mobile App Co-Lead, **Google Developer Group on Campus LGU**
 - 🎓 BS Software Engineering, 6th semester (Class of 2027)
@@ -96,4 +96,3 @@ I'm a Software Engineering student at Lahore Garrison University building clean,
 
 ---
 
-<p align="center">📫 Open to collaboration. Reach me at <a href="mailto:monammajeed1083@gmail.com">monammajeed1083@gmail.com</a></p>
